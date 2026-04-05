@@ -1,0 +1,9 @@
+region = "ru1"
+server_name = "devops-lab-prod"
+hostname = "devops-lab-prod"
+ssh_public_key_path = "/home/user/.ssh/id_ed25519.pub"
+
+cpu = 2
+ram_mb = 2048
+disk_mb = 20480
+cpu_class = "normal_cpu"
